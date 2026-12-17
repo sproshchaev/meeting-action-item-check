@@ -42,8 +42,8 @@ def main():
     parser.add_argument("--base-url", default="http://127.0.0.1:11882")
     parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
-    meetings = json.loads((ROOT / "data/meetings.json").read_text())
-    prompts = {mode: (ROOT / f"prompts/{mode}.txt").read_text() for mode in MODES}
+    meetings = json.loads((ROOT / "data/meetings.json").read_text(encoding="utf-8"))
+    prompts = {mode: (ROOT / f"prompts/{mode}.txt").read_text(encoding="utf-8") for mode in MODES}
     if args.output.exists():
         parser.error(f"output already exists: {args.output}")
 
