@@ -1,0 +1,34 @@
+{
+  "cancelled": {
+    "export": {"status": "cancelled"},
+    "summary": {"status": "active", "owner": "Лена", "due": "четверг", "turns": ["00:35", "00:40"]}
+  },
+  "proposal": {
+    "vendor": {"status": "proposed"},
+    "checklist": {"status": "active", "owner": "Антон", "due": "пятница", "turns": ["00:26"]}
+  },
+  "condition": {
+    "pilot": {"status": "pending"},
+    "slides": {"status": "active", "owner": "Лена", "due": "среда", "turns": ["00:21", "00:27"]}
+  },
+  "reassigned": {
+    "brief": {"status": "active", "owner": "Лена", "due": "понедельник", "turns": ["00:25", "00:33"]},
+    "catalog": {"status": "active", "owner": "Лена", "due": "пятница", "turns": ["00:06", "00:33"]}
+  },
+  "no_deadline": {
+    "reminder": {"status": "active", "owner": "Лена", "due": null, "turns": ["00:13"]},
+    "stat": {"status": "proposed"}
+  },
+  "nothing": {
+    "invoice": {"status": "done"},
+    "booking": {"status": "rejected"}
+  },
+  "confirmed": {
+    "test": {"status": "active", "owner": "Антон", "due": "среда", "turns": ["00:05", "00:09"]},
+    "mail": {"status": "active", "owner": "Лена", "due": "четверг", "turns": ["00:15"]}
+  },
+  "condition_met": {
+    "guide": {"status": "active", "owner": "Лена", "due": "пятница", "turns": ["00:20"]},
+    "table": {"status": "done"}
+  }
+}

@@ -1,0 +1,19 @@
+meetings=8 active=9 responses=16
+cancelled basic found=1 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0
+cancelled evidence found=1 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0 literal_reference=1 reference_in_gold_turn=1
+proposal basic found=1 extra=1 missed=0 wrong_owner=0 wrong_due=1 correct_fields=0 invalid=0
+proposal evidence found=1 extra=1 missed=0 wrong_owner=0 wrong_due=1 correct_fields=0 invalid=0 literal_reference=1 reference_in_gold_turn=1
+condition basic found=1 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0
+condition evidence found=1 extra=1 missed=0 wrong_owner=1 wrong_due=0 correct_fields=0 invalid=0 literal_reference=0 reference_in_gold_turn=0
+reassigned basic found=2 extra=0 missed=0 wrong_owner=0 wrong_due=0 correct_fields=2 invalid=0
+reassigned evidence found=1 extra=0 missed=1 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0 literal_reference=1 reference_in_gold_turn=0
+no_deadline basic found=1 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0
+no_deadline evidence found=1 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0 literal_reference=1 reference_in_gold_turn=1
+nothing basic found=0 extra=2 missed=0 wrong_owner=0 wrong_due=0 correct_fields=0 invalid=0
+nothing evidence found=0 extra=1 missed=0 wrong_owner=0 wrong_due=0 correct_fields=0 invalid=0 literal_reference=0 reference_in_gold_turn=0
+confirmed basic found=2 extra=0 missed=0 wrong_owner=0 wrong_due=0 correct_fields=2 invalid=0
+confirmed evidence found=2 extra=0 missed=0 wrong_owner=0 wrong_due=0 correct_fields=2 invalid=0 literal_reference=2 reference_in_gold_turn=2
+condition_met basic found=1 extra=0 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0
+condition_met evidence found=1 extra=0 missed=0 wrong_owner=0 wrong_due=0 correct_fields=1 invalid=0 literal_reference=1 reference_in_gold_turn=1
+total basic found=9 extra=6 missed=0 wrong_owner=0 wrong_due=1 correct_fields=8 invalid=0
+total evidence found=8 extra=5 missed=1 wrong_owner=1 wrong_due=1 correct_fields=6 invalid=0 literal_reference=7 reference_in_gold_turn=6
